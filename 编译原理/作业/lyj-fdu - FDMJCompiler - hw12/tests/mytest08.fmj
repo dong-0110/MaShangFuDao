@@ -1,0 +1,18 @@
+// fib
+public int main() {
+    int a = 3;
+    int[] nums;
+    class c1 c;
+    nums = new int[2];
+    c = new c1();
+    return c.long_f(1, 2, 3, 4, nums);
+}
+
+public class c1 {
+    public int long_f(int a, int b, int c, int d, int[] f) {
+        int ans;
+        ans = a + b + c + d;
+        f[0] = ans;
+        return f[0];
+    }
+}

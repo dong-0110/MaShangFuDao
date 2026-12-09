@@ -1,0 +1,5 @@
+// this can't be used in main method at (4,12)
+public int main() {
+    int a;
+    return this.a;
+}

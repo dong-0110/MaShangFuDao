@@ -1,0 +1,6 @@
+*.o
+*.out
+*.output
+*.ll
+lex.yy.c
+y.tab.c

@@ -1,0 +1,6 @@
+// test new array
+public int main() {
+    int[] a;
+    a = new int[4];
+    return length(a);
+}

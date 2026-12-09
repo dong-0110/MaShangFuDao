@@ -1,0 +1,4 @@
+//variable must be declared before used at (3,12)
+public int main() {
+    return a;
+}

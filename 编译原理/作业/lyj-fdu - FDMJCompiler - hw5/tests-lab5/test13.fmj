@@ -1,0 +1,7 @@
+//assign must have the same type in left and right at (6,5)
+public int main() {
+    int[] a;
+    int b;
+    a=new int[10];
+    b=a;
+}

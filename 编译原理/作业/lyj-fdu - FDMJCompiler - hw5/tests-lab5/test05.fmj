@@ -1,0 +1,5 @@
+// parameter of getarray must have a pointer value of array type at (4,21)
+public int main() {
+    int a;
+    return getarray(a);
+}

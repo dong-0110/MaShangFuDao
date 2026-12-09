@@ -1,0 +1,13 @@
+// test method call
+public int main() {
+    class c1 c;
+    c = new c1();
+    c.m1();
+}
+
+public class c1 {
+    int x;
+    public int m1() {
+        return this.x;
+    }
+}

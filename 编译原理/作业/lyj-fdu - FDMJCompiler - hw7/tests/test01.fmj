@@ -1,0 +1,9 @@
+public int main() {
+    int i=0; 
+    int a; 
+
+    a=1; 
+    i=i+1;
+    putint(a);
+    return a;
+}

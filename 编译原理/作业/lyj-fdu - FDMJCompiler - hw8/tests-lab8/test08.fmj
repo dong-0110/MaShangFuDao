@@ -1,0 +1,10 @@
+// test return array
+public int main() {
+}
+
+public class c1 {
+    public int[] m1() {
+        int[] a = {1};
+        return a;
+    }
+}

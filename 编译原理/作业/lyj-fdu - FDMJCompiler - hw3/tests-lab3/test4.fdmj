@@ -1,0 +1,7 @@
+public int main () {
+val=319;
+val=val*({putint(val);
+val=2023;
+} val-1)+val;
+putch(val);
+}

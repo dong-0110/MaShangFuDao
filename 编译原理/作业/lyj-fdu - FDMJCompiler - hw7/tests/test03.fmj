@@ -1,0 +1,8 @@
+public int main() {
+    int i=0; 
+    int a; 
+
+    while (!(({a=i; i=i+1;} i)<8));
+    putint(a);
+    return a;
+}

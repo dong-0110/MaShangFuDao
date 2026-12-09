@@ -1,0 +1,12 @@
+public int main() {
+  int a;
+  int b;
+
+  b=1;
+  if (b>0) 
+    a=3;
+  else
+    a=2;
+  while (b+10 >= ({a=a+1; a=a;} a));
+  return ({a=12;} a);
+}

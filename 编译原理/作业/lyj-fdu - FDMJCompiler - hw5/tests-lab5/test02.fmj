@@ -1,0 +1,5 @@
+//new can only be used for array and object at (4,7)
+public int main() {
+    int a;
+    a=new int[20];
+}

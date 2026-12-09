@@ -1,0 +1,6 @@
+// test get
+public int main() {
+    int a;
+    a = getint();
+    a = getch();
+}

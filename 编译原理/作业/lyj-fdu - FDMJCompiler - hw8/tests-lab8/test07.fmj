@@ -1,0 +1,5 @@
+// test putarray
+public int main() {
+    int[] a={1,2};
+    putarray(1,a);
+}

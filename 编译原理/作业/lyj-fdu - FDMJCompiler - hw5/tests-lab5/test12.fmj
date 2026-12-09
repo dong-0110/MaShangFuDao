@@ -1,0 +1,6 @@
+//exp in while() must have integer values at (5,11)
+public int main() {
+    int[] a;
+    a=new int[10];
+    while(a);
+}

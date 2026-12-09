@@ -1,0 +1,52 @@
+#ifndef TRANSLATE_H
+#define TRANSLATE_H
+
+#include "fdmjast.h"
+#include "temp.h"
+#include "treep.h"
+#include "types.h"
+#include "util.h"
+
+/* structs */
+
+typedef struct Tr_exp_ *Tr_exp;
+typedef struct Tr_expList_ *Tr_expList;
+
+/* translate */
+
+// methods
+T_funcDeclList Tr_FuncDeclList(T_funcDecl fd, T_funcDeclList fdl);
+T_funcDecl Tr_MainMethod(Tr_exp vdl, Tr_exp sl);
+
+// stms
+Tr_exp Tr_StmList(Tr_exp vdl, Tr_exp sl);
+Tr_exp Tr_IfStm(Tr_exp test, Tr_exp then, Tr_exp elsee);
+Tr_exp Tr_WhileStm(Tr_exp test, Tr_exp loop, Temp_label whiletest, Temp_label whileend);
+Tr_exp Tr_AssignStm(Tr_exp location, Tr_exp value);
+Tr_exp Tr_ArrayInit(Tr_exp arr, Tr_expList init);
+Tr_exp Tr_Continue(Temp_label whiletest);
+Tr_exp Tr_Break(Temp_label whileend);
+Tr_exp Tr_Return(Tr_exp ret);
+Tr_exp Tr_Putint(Tr_exp exp);
+Tr_exp Tr_Putch(Tr_exp exp);
+Tr_exp Tr_Putarray(Tr_exp pos, Tr_exp arr);
+Tr_exp Tr_Starttime();
+Tr_exp Tr_Stoptime();
+
+// exps
+Tr_expList Tr_ExpList(Tr_exp head, Tr_expList tail);
+Tr_exp Tr_OpExp(A_binop op, Tr_exp left, Tr_exp right);
+Tr_exp Tr_ArrayExp(Tr_exp arr, Tr_exp pos);
+Tr_exp Tr_BoolConst(bool b);
+Tr_exp Tr_NumConst(int num);
+Tr_exp Tr_LengthExp(Tr_exp exp);
+Tr_exp Tr_IdExp(Temp_temp tmp);
+Tr_exp Tr_NewIntArrExp(Tr_exp size);
+Tr_exp Tr_NotExp(Tr_exp exp);
+Tr_exp Tr_MinusExp(Tr_exp exp);
+Tr_exp Tr_EscExp(Tr_exp stm, Tr_exp exp);
+Tr_exp Tr_Getint();
+Tr_exp Tr_Getch();
+Tr_exp Tr_Getarray(Tr_exp exp);
+
+#endif

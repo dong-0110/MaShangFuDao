@@ -1,0 +1,7 @@
+//[] can only be used for array at (6,12)
+public int main() {
+    int[] a;
+    int b;
+    a=new int[10];
+    return b[2];
+}

@@ -1,0 +1,5 @@
+//parameter of new must be int at (4,15)
+public int main() {
+    int[] a;
+    a=new int[a];
+}

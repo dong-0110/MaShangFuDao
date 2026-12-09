@@ -1,0 +1,6 @@
+//exp in if() must have integer values at (5,8)
+public int main() {
+    int[] a;
+    a=new int[10];
+    if(a) return 0;
+}

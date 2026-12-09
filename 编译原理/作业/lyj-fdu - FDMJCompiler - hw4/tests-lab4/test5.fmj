@@ -1,0 +1,13 @@
+// test put and get
+public int main() {
+    int a=2;
+    int[] b;
+    int c;
+    putint(a);
+    a = getint();
+    a = getch();
+    putch(a);
+    c = getarray(b);
+    putint(c);
+    putarray(b,1);
+}

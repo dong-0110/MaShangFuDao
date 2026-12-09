@@ -1,0 +1,11 @@
+*.o
+*.out
+*.output
+*.ll
+*.s
+*.ast
+*.irp
+*.stm
+*.liv
+lex.yy.c
+y.tab.c

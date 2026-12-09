@@ -1,0 +1,12 @@
+public int main() {
+    int a=1;
+    int b;
+    int []c;
+    c=new int[10];
+    a=getint();
+    putint(a);
+    putch(10);
+    b=getarray(c);
+    putarray(b,c);
+    return a+1;
+}

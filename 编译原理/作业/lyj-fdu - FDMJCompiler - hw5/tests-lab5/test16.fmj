@@ -1,0 +1,6 @@
+//return must have the same type with method at (5,12)
+public int main() {
+    int[] a;
+    a=new int[10];
+    return a;
+}

@@ -1,0 +1,7 @@
+// test getarray
+public int main() {
+    int[] a;
+    int b;
+    a = new int[4];
+    b = getarray(a);
+}

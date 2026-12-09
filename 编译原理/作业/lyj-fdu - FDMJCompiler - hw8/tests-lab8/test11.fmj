@@ -1,0 +1,10 @@
+// test class variable access
+public int main() {
+    class c1 c;
+    c = new c1();
+    return c.x;
+}
+
+public class c1 {
+    int x = 4;
+}

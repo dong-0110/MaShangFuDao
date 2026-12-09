@@ -1,0 +1,4 @@
+// parameter of length must have a pointer value of array type at (3,19)
+public int main() {
+    return length(20);
+}

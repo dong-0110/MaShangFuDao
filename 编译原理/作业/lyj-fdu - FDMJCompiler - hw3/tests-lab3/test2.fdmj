@@ -1,0 +1,8 @@
+// test
+public int main() {
+/*
+I want to test
+comment */
+    putint(10000000);
+}
+

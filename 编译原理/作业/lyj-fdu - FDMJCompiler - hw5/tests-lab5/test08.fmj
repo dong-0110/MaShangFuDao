@@ -1,0 +1,8 @@
+//op can only used for int at (7,9)
+public int main() {
+    int[] a;
+    int b;
+    int c=2;
+    a=new int[10];
+    b=c+a;
+}

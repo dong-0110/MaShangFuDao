@@ -1,0 +1,6 @@
+//variable can only be declared once at (5,5)
+public int main() {
+    int a;
+    int b;
+    int a;
+}

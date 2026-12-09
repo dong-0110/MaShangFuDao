@@ -1,0 +1,6 @@
+// test brackets
+public int main() {
+    int a = 10;
+    int b;
+    b = (a + 1) - (a * a / a);
+}

@@ -1,0 +1,6 @@
+// test put
+public int main() {
+    int a = 10;
+    putint(a);
+    putch(a);
+}

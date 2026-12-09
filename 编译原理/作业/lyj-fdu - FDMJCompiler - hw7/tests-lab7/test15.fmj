@@ -1,0 +1,7 @@
+// test shortcut1
+public int main() {
+    int a = 10;
+    int b;
+    b = ({a=10;} true)||({a=20;} false);
+    b = ({a=10;} false)&&({a=20;} false);
+}

@@ -1,0 +1,11 @@
+public int main() {
+    int i=0; 
+    int[] a={1,2,3}; 
+
+    while (!(a[2]>i)) a=new int[i+1];
+    putint(a[0]);
+    a[]={};
+    a[]={5};
+    a[]={6,7,8,9};
+    return i;
+}

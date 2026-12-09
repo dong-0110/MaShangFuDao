@@ -1,0 +1,14 @@
+// test class variable access in subclass
+public int main() {
+    class c2 c;
+    c = new c2();
+    return c.x + c.y;
+}
+
+public class c1 {
+    int x;
+}
+
+public class c2 extends c1 {
+    int y;
+}

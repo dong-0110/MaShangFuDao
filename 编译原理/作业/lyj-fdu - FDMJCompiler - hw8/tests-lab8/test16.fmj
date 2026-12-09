@@ -1,0 +1,22 @@
+// test class upcast
+public int main() {
+    class c1 c;
+    c = new c2();
+    return c.m();
+}
+
+public class c1 {
+    public int m() {
+        return 200;
+    }
+}
+
+public class c2 extends c1 {
+    public int m() {
+        return 300;
+    }
+
+    public int m2() {
+        return 400;
+    }
+}

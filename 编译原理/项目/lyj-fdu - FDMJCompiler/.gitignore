@@ -1,0 +1,12 @@
+*.o
+*.out
+*.output
+*.ll
+*.s
+*.ast
+*.irp
+*.stm
+*.liv
+.vscode/
+mytests/
+build/

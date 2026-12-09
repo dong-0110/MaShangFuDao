@@ -1,0 +1,8 @@
+//index of array must be int at (7,14)
+public int main() {
+    int[] a;
+    int[] b;
+    a=new int[10];
+    b=new int[20];
+    return a[b];
+}
